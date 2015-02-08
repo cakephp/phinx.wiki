@@ -10,7 +10,7 @@ Releases can only be performed by project admins.
 
 ## Steps to Release a New Version
 1. Update the release version in `docs/conf.py`.
-1. Update the application version in `app/phinx.php`.
+1. Update the application version in `src/Phinx/Console/PhinxApplication.php`.
 1. Add to the CHANGELOG in `README.md`.
 1. Here is a sample commit of the steps above: https://github.com/robmorgan/phinx/commit/faf042dfe9c700b233c6c3da6689976f8c9a81b2
 1. Commit these changes to the current development branch and push to Github.
