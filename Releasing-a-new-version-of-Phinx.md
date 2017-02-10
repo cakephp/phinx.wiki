@@ -20,6 +20,8 @@ Releases can only be performed by project admins.
 1. Push the tag to Github `git push origin v0.4.1`.
 1. Go to https://github.com/robmorgan/phinx/releases/new to draft a new release.
 1. Choose the tag just released.
+1. The release name should be the same as the tag. E.g: `v0.7.0`.
+1. The release notes are copied from `CHANGELOG.md`.
 1. Publish release.
 1. The documentation is automatically generated from the `master` branch.
 1. Checkout the `gh-pages` branch and update the Phinx version. There are two places in `index.html` to update. The version showed on the homepage and the Google Analytics tracking snippet. See an example commit: https://github.com/robmorgan/phinx/commit/3b50a762a71dd63caa47025e771bb7a3baa8f042
