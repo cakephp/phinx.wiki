@@ -11,7 +11,7 @@ Releases can only be performed by project admins.
 ## Steps to Release a New Version
 1. Checkout the `master` branch
 1. Update the release version in `docs/conf.py`.
-1. Update the application version in `src/Phinx/Console/PhinxApplication.php`.
+1. Update the application version in `composer.json`.
 1. Add to the `CHANGELOG.md`.
 1. Here is a sample commit of the steps above: https://github.com/cakephp/phinx/commit/6fd56a6e5d93f37fe40e33d90461dc5a9d9e60a1
 1. Commit these changes to the current development branch and push to Github.
