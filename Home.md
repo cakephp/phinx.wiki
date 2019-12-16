@@ -1,4 +1,4 @@
-Phinx version and branch overview
+## Phinx version and branch overview
 
 | Phinx | branch | PHP min |
 | --- | --- | --- |
