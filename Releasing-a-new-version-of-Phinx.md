@@ -11,8 +11,7 @@ Releases can only be performed by project admins.
 ## Steps to Release a New Version
 1. Checkout the `master` branch
 1. Update the release version in `docs/conf.py`.
-1. Update the application version in `composer.json`.
-1. Add to the `CHANGELOG.md`.
+1. ~~Add to the `CHANGELOG.md`~~.
 1. Here is a sample commit of the steps above: https://github.com/cakephp/phinx/commit/6fd56a6e5d93f37fe40e33d90461dc5a9d9e60a1
 1. Commit these changes to the current development branch and push to Github.
 1. Create a tag of the development branch: `git tag -a v0.4.1 -m 'Tagging release 0.4.1'`
@@ -20,7 +19,7 @@ Releases can only be performed by project admins.
 1. Push the tag to Github `git push origin v0.4.1`.
 1. Go to https://github.com/cakephp/phinx/releases/new to draft a new release.
 1. Choose the tag just released.
-1. The release name should be the same as the tag. E.g: `v0.7.0`.
+1. The release name should be the same as the tag. E.g: `0.7.0` (no `v` prefix!).
 1. The release notes are copied from `CHANGELOG.md`.
 1. Publish release.
 1. The documentation is automatically generated from the `master` branch.
