@@ -2,5 +2,5 @@
 
 | Phinx | branch | PHP min |
 | --- | --- | --- |
-|0.11 | master | PHP 5.6 |
-|0.12 (planned) | 0.next | PHP 7.2 |
+|0.11 | 0.11.x | PHP 5.6 |
+|0.12 | master | PHP 7.2 |
