@@ -1,6 +1,6 @@
 This page outlines the process involved in releasing a new version of Phinx.
 
-We roughly follow semantic versioning but generally we perform a release for a group of commits. The PATCH version is incremented the most often, followed by MINOR.
+We roughly follow semantic versioning but generally, we perform a release for a group of commits. The PATCH version is incremented the most often, followed by MINOR.
 
 The first MAJOR release will be 1.0.0 when the Phinx API is finalized.
 
@@ -14,9 +14,9 @@ Releases can only be performed by project admins.
 1. ~~Add to the `CHANGELOG.md`~~.
 1. Here is a sample commit of the steps above: https://github.com/cakephp/phinx/commit/6fd56a6e5d93f37fe40e33d90461dc5a9d9e60a1
 1. Commit these changes to the current development branch and push to Github.
-1. Create a tag of the development branch: `git tag -a v0.4.1 -m 'Tagging release 0.4.1'`
+1. Create a tag of the development branch: `git tag -a 0.4.1 -m 'Tagging release 0.4.1'`
 1. Ensure Travis CI & App Veyor are passing for the development branch.
-1. Push the tag to Github `git push origin v0.4.1`.
+1. Push the tag to Github `git push origin 0.4.1`.
 1. Go to https://github.com/cakephp/phinx/releases/new to draft a new release.
 1. Choose the tag just released.
 1. The release name should be the same as the tag. E.g: `0.7.0` (no `v` prefix!).
