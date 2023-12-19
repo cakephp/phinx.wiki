@@ -2,7 +2,9 @@
 
 | Phinx | branch | PHP min |
 | --- | --- | --- |
-|0.11 | 0.11.x | PHP 5.6 |
-|0.12 | 0.x | PHP 7.2 |
+|0.11 [EOL] | 0.11.x | PHP 5.6 |
+|0.12 [EOL] | 0.x | PHP 7.2 |
+|0.15 | 0.x | PHP 8.1 |
 
-Next major: 0.13 (0.next branch then)
+
+Next major: 0.16 (0.next branch then)
